@@ -1,0 +1,91 @@
+:root {
+    --primary: #2c3e50;
+    --green: #27ae60;
+    --red: #e74c3c;
+    --bg: #f4f7f6;
+    --white: #ffffff;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: var(--bg);
+    margin: 0;
+    padding: 15px;
+}
+
+.container { max-width: 1200px; margin: 0 auto; }
+
+header { text-align: center; margin-bottom: 25px; }
+
+.main-nav { margin-top: 15px; }
+.main-nav a {
+    text-decoration: none;
+    color: var(--primary);
+    padding: 8px 15px;
+    font-weight: bold;
+}
+.main-nav a.active { color: var(--green); border-bottom: 2px solid var(--green); }
+
+/* Cartões de Resumo */
+.summary-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.summary-item {
+    background: var(--white);
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.summary-item span { font-size: 0.9rem; color: #666; display: block; }
+.summary-item strong { font-size: 1.5rem; }
+.total-vendas strong { color: var(--green); }
+.total-gastos strong { color: var(--red); }
+.saldo-final { background: var(--primary); color: white; }
+.saldo-final span { color: #bdc3c7; }
+
+/* Grid de Formulários e Tabelas */
+.dashboard-grid, .tables-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 20px;
+}
+
+.card, .table-container {
+    background: var(--white);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.form-group { margin-bottom: 15px; display: flex; flex-direction: column; }
+label { font-weight: bold; margin-bottom: 5px; font-size: 0.9rem; }
+input { padding: 10px; border: 1px solid #ddd; border-radius: 4px; }
+
+button {
+    width: 100%; padding: 12px; border: none; border-radius: 4px;
+    color: white; font-weight: bold; cursor: pointer;
+}
+.btn-venda { background: var(--green); }
+.btn-investimento { background: var(--red); }
+
+/* Títulos das Tabelas */
+.title-vendas { color: var(--green); border-bottom: 2px solid var(--green); padding-bottom: 5px; }
+.title-investimentos { color: var(--red); border-bottom: 2px solid var(--red); padding-bottom: 5px; }
+
+table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+th, td { padding: 12px; text-align: left; border-bottom: 1px solid #eee; }
+.text-green { color: var(--green); font-weight: bold; }
+.text-red { color: var(--red); font-weight: bold; }
+
+.filter-bar { margin: 20px 0; background: #eee; padding: 10px; border-radius: 5px; }
+
+/* Mobile */
+@media (max-width: 600px) {
+    .dashboard-grid, .tables-grid { grid-template-columns: 1fr; }
+}

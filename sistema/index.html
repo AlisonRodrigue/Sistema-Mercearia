@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Produtos - Mercearia</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="sidebar">
+    <div class="logo">🛒 Mercearia Pai e Filho</div>
+    <ul>
+        <li><a href="main.html">🏠 Painel Principal</a></li>
+        <li><a href="index.html" class="active">📦 Cadastro de Produtos</a></li>
+        <li><a href="vendas.html">💰 Vendas e Investimentos</a></li>
+    </ul>
+</nav>
+
+<main class="content">
+    <header>
+        <h1>📦 Cadastro de Produtos</h1>
+        <p>Adicione novos itens ao seu estoque</p>
+    </header>
+
+    <section class="card">
+        <h3>Preencha os dados do produto</h3>
+        <form id="formProduto">
+            <div class="form-grid">
+                <div class="form-group">
+                    <label for="id_produto">ID / Código</label>
+                    <input type="text" id="id_produto" placeholder="Ex: 1001" required>
+                </div>
+                <div class="form-group">
+                    <label for="nome">Nome do Produto</label>
+                    <input type="text" id="nome" placeholder="Ex: Arroz 5kg" required>
+                </div>
+                <div class="form-group">
+                    <label for="data_fab">Fabricação</label>
+                    <input type="date" id="data_fab" required>
+                </div>
+                <div class="form-group">
+                    <label for="data_val">Validade</label>
+                    <input type="date" id="data_val" required>
+                </div>
+                <div class="form-group">
+                    <label for="preco_custo">Preço de Custo (Nota)</label>
+                    <input type="number" step="0.01" id="preco_custo" placeholder="0,00" required>
+                </div>
+                <div class="form-group">
+                    <label for="preco_venda">Preço de Venda</label>
+                    <input type="number" step="0.01" id="preco_venda" placeholder="0,00" required>
+                </div>
+                <button type="submit" class="btn-submit">Cadastrar Produto</button>
+            </div>
+        </form>
+    </section>
+
+    <section class="table-container">
+        <h3>Produtos Cadastrados</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Produto</th>
+                    <th>Validade</th>
+                    <th>Venda</th>
+                </tr>
+            </thead>
+            <tbody id="listaProdutos">
+                <tr>
+                    <td><span class="badge-id">#001</span></td>
+                    <td>Feijão Carioca 1kg</td>
+                    <td>10/02/2025</td>
+                    <td class="price-tag">R$ 7,90</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+</main>
+
+</body>
+</html>

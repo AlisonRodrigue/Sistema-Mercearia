@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel Principal - Mercearia</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+<nav class="sidebar">
+    <div class="logo">🛒 Mercearia Pai e Filho</div>
+    <ul>
+        <li><a href="main.html" class="active">🏠 Painel Principal</a></li>
+        <li><a href="index.html">📦 Cadastro de Produtos</a></li>
+        <li><a href="vendas.html">💰 Vendas e Investimentos</a></li>
+    </ul>
+</nav>
+
+<main class="content">
+    <header>
+        <h1>Bem-vindo, Administrador</h1>
+        <p>Aqui está o resumo da sua mercearia hoje.</p>
+    </header>
+
+    <div class="stats-grid">
+        <div class="stat-card green">
+            <span class="label">Vendas do Mês</span>
+            <strong class="value">R$ 4.250,00</strong>
+        </div>
+        <div class="stat-card red">
+            <span class="label">Investimentos (Saídas)</span>
+            <strong class="value">R$ 1.800,00</strong>
+        </div>
+        <div class="stat-card gold">
+            <span class="label">Lucro Líquido</span>
+            <strong class="value">R$ 2.450,00</strong>
+        </div>
+    </div>
+
+    <div class="main-layout">
+        <div class="column">
+            <section class="card-painel">
+                <h3>📊 Desempenho Mensal</h3>
+                <table class="tabela-dashboard">
+                    <thead>
+                        <tr>
+                            <th>Mês</th>
+                            <th>Vendas</th>
+                            <th>Saldo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Janeiro</td>
+                            <td>R$ 3.800,00</td>
+                            <td class="pos">+ R$ 1.200</td>
+                        </tr>
+                        <tr>
+                            <td>Fevereiro</td>
+                            <td>R$ 4.250,00</td>
+                            <td class="pos">+ R$ 2.450</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </div>
+
+        <div class="column">
+            <section class="card-painel">
+                <h3>⚠️ Alerta de Validade</h3>
+                <div class="alert-item urgent">
+                    <p><strong>Arroz Tio João 5kg</strong> - Vence em 3 dias!</p>
+                </div>
+                <div class="alert-item warning">
+                    <p><strong>Iogurte Morango 1L</strong> - Vence em 8 dias.</p>
+                </div>
+                <div class="alert-item warning">
+                    <p><strong>Pão de Forma Plus</strong> - Vence em 10 dias.</p>
+                </div>
+            </section>
+        </div>
+    </div>
+</main>
+
+</body>
+</html>

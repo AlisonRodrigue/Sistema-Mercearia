@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vendas e Investimentos - Mercearia</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="vendas.css">
+</head>
+<body>
+
+<nav class="sidebar">
+    <div class="logo">🛒 Mercearia Pai e Filho</div>
+    <ul>
+        <li><a href="main.html">🏠 Painel Principal</a></li>
+        <li><a href="index.html">📦 Cadastro de Produtos</a></li>
+        <li><a href="vendas.html" class="active">💰 Vendas e Investimentos</a></li>
+    </ul>
+</nav>
+
+<main class="content">
+    <header>
+        <h1>💰 Gestão Financeira</h1>
+        <p>Registre entradas de vendas e saídas de investimentos.</p>
+    </header>
+
+    <div class="summary-cards">
+        <div class="summary-item total-vendas">
+            <span>Total Vendas</span>
+            <strong>R$ 0,00</strong>
+        </div>
+        <div class="summary-item total-gastos">
+            <span>Investimentos</span>
+            <strong>R$ 0,00</strong>
+        </div>
+    </div>
+
+    <div class="dashboard-grid">
+        <section class="card entrada">
+            <h3>🛒 Registrar Venda</h3>
+            <form>
+                <div class="form-group">
+                    <label>Data</label>
+                    <input type="date" required>
+                </div>
+                <div class="form-group">
+                    <label>Valor da Venda (R$)</label>
+                    <input type="number" step="0.01" placeholder="0,00" required>
+                </div>
+                <button type="submit" class="btn-venda">Lançar Venda</button>
+            </form>
+        </section>
+
+        <section class="card saida">
+            <h3>🧾 Notas e Investimentos</h3>
+            <form>
+                <div class="form-group">
+                    <label>Data</label>
+                    <input type="date" required>
+                </div>
+                <div class="form-group">
+                    <label>Descrição (Nota/Item)</label>
+                    <input type="text" placeholder="Ex: Fornecedor de Bebidas" required>
+                </div>
+                <div class="form-group">
+                    <label>Valor (R$)</label>
+                    <input type="number" step="0.01" placeholder="0,00" required>
+                </div>
+                <button type="submit" class="btn-investimento">Lançar Despesa</button>
+            </form>
+        </section>
+    </div>
+
+    <div class="filter-bar">
+        <label>Filtrar Mês:</label>
+        <input type="month" value="2024-02">
+    </div>
+
+    <div class="tables-grid">
+        <div class="table
